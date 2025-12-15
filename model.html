@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Modal Component Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body>
+    <link rel="stylesheet" href="C:\Users\vraj01\Desktop\Task 4\components\models\model.css">
+    <button class="btn" id="openModal">Open Modal</button>
+    <div class="modal" id="modal">
+      <div class="modal__box">
+        <button class="modal__close" id="closeModal">&times;</button>
+        <h2 class="modal__title">Delete Confirmation</h2>
+        <p class="modal__text">
+          This action cannot be undone. Are you sure you want to continue?
+        </p>
+        <button class="btn" id="cftbtn">Confirm</button>
+      </div>
+    </div>
+    <script>
+      const openBtn = document.getElementById("openModal");
+      const closeBtn = document.getElementById("closeModal");
+      const modal = document.getElementById("modal");
+      const cfmbtn = document.getElementById("cftbtn");
+      openBtn.addEventListener("click", () => {
+        modal.classList.add("modal--active");
+      });
+      closeBtn.addEventListener("click", () => {
+        modal.classList.remove("modal--active");
+      });
+      cftbtn.addEventListener("click", () => {
+       modal.classList.remove("modal--active");
+      });
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          modal.classList.remove("modal--active");
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+:root {
+    /* COLORS */
+    --primary: #4361ee;
+    --primary-dark: #3a56d4;
+    --text-dark: #212529;
+    --text-light: #ffffff;
+    --background: #f8f9fa;
+    --border: #dee2e6;
+
+    /* TYPOGRAPHY */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+
+    /* SPACING (4/8/16/32/64 scale) */
+    --space-1: 0.25rem; /* 4px */
+    --space-2: 0.5rem;  /* 8px */
+    --space-3: 1rem;    /* 16px */
+    --space-4: 2rem;    /* 32px */
+    --space-5: 4rem;    /* 64px */
+
+    /* RADIUS */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+
+    /* SHADOWS */
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.12);
+}

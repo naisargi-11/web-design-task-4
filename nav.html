@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Navbar Component Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <link rel="stylesheet" href="C:\Users\vraj01\Desktop\Task 4\styles\tokens.css">
+    <link rel="stylesheet" href="C:\Users\vraj01\Desktop\Task 4\components\navigation\nav.css">
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="navbar__container">
+        <div class="navbar__logo">Welcome to Our Ice Cream Shop</div>
+        <button 
+          class="navbar__toggle" 
+          id="navToggle" 
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >☰</button>
+        <div class="navbar__menu" id="navMenu">
+          <a href="#about-us" class="navbar__link">About Us</a>
+          <a href="#C:\Users\vraj01\Desktop\Task 4\components\cards\card.html" class="navbar__link">Flavors</a>
+          <a href="#contact" class="navbar__link">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <main class="page">
+      <section id="about-us">
+        <h2 style="font-family: Trirong;">INGREDIENT STORY</h2>
+        <div class="about-content">
+          <div class="ingredient">
+            <h4 style="font-family: Trirong;">1. FRUITS</h4>
+            <p style="font-family: Trirong;">Fruit is in the DNA of Naturals ice cream. It’s what makes our ice creams unique and original. We go to great lengths to source fresh fruits only from their most popular locations. Fruits that are freshly plucked from farms which eventually end up into freshly served scoops of delicious naturals ice cream.</p>
+          </div>
+          <div class="ingredient">
+            <h4 style="font-family: Trirong;">2. MILK</h4>
+            <p style="font-family: Trirong;">Milk is a key ingredient in ice cream. And the milk that goes into Naturals ice cream comes from the same vendor that we started doing business with, around three decades ago. This makes our ice creams rich, creamy and most importantly, consistent.</p>
+          </div>
+          <div class="ingredient">
+            <h4 style="font-family: Trirong;">3. SUGAR</h4>
+            <p style="font-family: Trirong;">We use pharma sugar, which is so fine and pure that it’s certified to be used even in medicines. Because we make sure only the best makes its way into our scoops.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@icecreamshop.com</p>
+        <p>&copy; 2023 Ice Cream Shop. All rights reserved.</p>
+      </section>
+    </footer>
+    <script>
+      const toggle = document.getElementById("navToggle");
+      const menu = document.getElementById("navMenu");
+      toggle.addEventListener("click", () => {
+        const active = menu.classList.toggle("navbar__menu--active");
+        toggle.setAttribute("aria-expanded", active);
+      });
+    </script>
+  </body>
+</html>

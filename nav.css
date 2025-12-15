@@ -1,0 +1,122 @@
+:root {
+  --primary: #4361ee;
+  --text-dark: #1f2937;
+  --text-muted: #6b7280;
+  --bg-surface: #ffffff;
+  --border-subtle: #e5e7eb;
+  --radius-md: 10px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+  --shadow-sm: 0 4px 10px rgba(0,0,0,0.08);
+  --transition-fast: 0.15s ease;
+}
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background: #f3f4f6;
+}
+.navbar {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+.navbar__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar__logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+}
+.navbar__menu {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+.navbar__link {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark);
+  padding: 6px 0;
+  position: relative;
+  transition: color var(--transition-fast);
+}
+.navbar__link:hover {
+  color: var(--primary);
+}
+.navbar__link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width var(--transition-fast);
+}
+.navbar__link:hover::after {
+  width: 100%;
+}
+.navbar__toggle {
+  display: none;
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .navbar__toggle {
+    display: block;
+  }
+  .navbar__menu {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    flex-direction: column;
+    padding: var(--spacing-lg);
+    border-top: 1px solid var(--border-subtle);
+    display: none;
+  }
+  .navbar__menu--active {
+      display: flex;
+  }
+}
+#about-us {
+  padding: 20px;
+  text-align: center;
+  background-color: #f1f1f1;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 1200px;
+}
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+}
+.page h1 {
+  margin-bottom: var(--spacing-sm);
+}
+.page p {
+  color: var(--text-muted);
+  max-width: 600px;
+}
+footer{
+  background: #ffffff;
+  text-align: center;
+}

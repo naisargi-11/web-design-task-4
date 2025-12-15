@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form Component Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <link rel="stylesheet" href="C:\Users\vraj01\Desktop\Task 4\styles\tokens.css">
+    <link rel="stylesheet" href="C:\Users\vraj01\Desktop\Task 4\components\forms\form.css">
+    <form class="form" id="signupForm" novalidate>
+      <h2 class="form__title">Create Account</h2>
+      <p class="form__subtitle">Sign up with your email & password</p>
+      <div class="form__group">
+        <label class="form__label" for="name">Full Name</label>
+        <input type="text" id="name" class="form__input" />
+        <div class="form__error">Name is required</div>
+      </div>
+      <div class="form__group">
+        <label class="form__label" for="email">Email Address</label>
+        <input type="email" id="email" class="form__input" />
+        <div class="form__error">Enter a valid email</div>
+      </div>
+      <div class="form__group">
+        <label class="form__label" for="password">Password</label>
+        <input type="password" id="password" class="form__input" />
+        <div class="form__error">Minimum 6 characters</div>
+      </div>
+      <button class="btn" type="submit">Create Account</button>
+    </form>
+    <script>
+      const form = document.getElementById("signupForm");
+      const inputs = document.querySelectorAll(".form__input");
+      form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      let valid = true;
+        inputs.forEach((input) => {
+          const error = input.nextElementSibling;
+          if (!input.value.trim()) {
+            input.classList.add("form__input--error");
+            error.style.display = "block";
+            valid = false;
+          } else {
+            input.classList.remove("form__input--error");
+            error.style.display = "none";
+          }
+        });
+        if (
+          document.getElementById("password").value.length < 6
+        ) {
+          const pass = document.getElementById("password");
+          pass.classList.add("form__input--error");
+          pass.nextElementSibling.textContent = "Minimum 6 characters";
+          pass.nextElementSibling.style.display = "block";
+          valid = false;
+        }
+        if (valid) {
+          alert("Form submitted successfully ✅");
+          form.reset();
+        }
+      });
+    </script>
+  </body>
+</html>
